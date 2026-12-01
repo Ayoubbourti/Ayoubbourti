@@ -1,252 +1,253 @@
-# 👋 Hi, I'm Ayoub Bourti
-
-<!-- ANIMATED HEADER -->
+<!-- ═════════════════════════ HERO BANNER ═════════════════════════ -->
 <div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&height=240&color=0:0D1117,35:1F6FEB,70:8B5CF6,100:EC4899&text=Ayoub%20Bourti&fontColor=FFFFFF&fontSize=62&fontAlignY=36&desc=Machine%20Learning%20Engineer%20%C2%B7%20AI%20%26%20Data%20Science&descSize=20&descAlignY=58&animation=fadeIn" width="100%" alt="Ayoub Bourti banner"/>
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=23&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=750&lines=Machine+Learning+Engineer;AI+%26+Data+Science+Master's+Student;Building+Intelligent+Data-Driven+Systems;Turning+Data+into+Intelligence" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=900&color=58A6FF&center=true&vCenter=true&width=760&height=40&lines=Turning+data+into+intelligence;Building+end-to-end+ML+systems;Autoencoders+%C2%B7+Predictive+Maintenance+%C2%B7+RAG;Open+to+a+PFE+internship+%E2%80%94+Feb+2027" alt="Typing SVG"/>
 </a>
 
-<br/>
-
-**Master's Student in Artificial Intelligence & Data Science**
-
-*Aspiring Machine Learning Engineer | Building Intelligent Systems*
-
-<br/>
+<br/><br/>
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ayoub-bourti-b831b22b4/)
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-8B5CF6?style=for-the-badge&logo=googlechrome&logoColor=white)](https://ayoubbourti.github.io)
+[![Portfolio](https://img.shields.io/badge/Portfolio-ayoubbourti.github.io-8B5CF6?style=for-the-badge&logo=googlechrome&logoColor=white)](https://ayoubbourti.github.io)
 [![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Ayoubbourti)
+<br/>
+
+<img src="https://img.shields.io/badge/%F0%9F%9F%A2%20OPEN%20TO%20WORK-PFE%20%C2%B7%206%20months%20%C2%B7%20starting%20February%202027-2EA043?style=for-the-badge&labelColor=0D1117" alt="Open to work"/>
+
+</div>
 
 <br/>
 
-![Profile Views](https://komarev.com/ghpvc/?username=Ayoubbourti&style=flat-square&color=58A6FF&label=PROFILE+VIEWS)
+<!-- ═════════════════════════ ABOUT ═════════════════════════ -->
+## 🧠 About
 
-</div>
+> [!NOTE]
+> **Master's student in Artificial Intelligence & Data Science** at the Faculty of Sciences and Technologies of Tangier, Morocco.
+> I build reliable, scalable and data-driven solutions that solve real-world problems.
 
----
+<table>
+<tr>
+<td width="50%" valign="top">
 
-## 🧠 About Me
+**🎯 What I do**
+- 🤖 Machine Learning, Deep Learning & predictive modeling
+- 📊 Feature engineering & statistical learning
+- 🏭 AI for industrial systems & predictive maintenance
+- 🔬 NLP, Retrieval-Augmented Generation, Computer Vision
 
-I'm an **AI & Data Science Master's student** at the Faculty of Sciences and Technologies of Tangier, Morocco, with a strong interest in Machine Learning and intelligent systems.
+</td>
+<td width="50%" valign="top">
 
-My goal is to develop reliable, scalable and data-driven solutions that solve real-world problems.
+**🔭 Right now**
+- 🧬 Experimenting with **Autoencoders** (AE vs PCA, sparse, contractive, denoising, VAE)
+- 🧪 Improving model evaluation & optimization
+- 🧠 Exploring Generative AI, RAG and intelligent agents
+- 🚀 Building end-to-end AI applications
 
-- 🎓 Master's student in Artificial Intelligence & Data Science.
-- 🤖 Focused on Machine Learning, Deep Learning and Predictive Modeling.
-- 📊 Interested in Data Science, Feature Engineering and Statistical Learning.
-- 🏭 Exploring AI applications in industrial systems and predictive maintenance.
-- 🔬 Interested in NLP, Retrieval-Augmented Generation and Computer Vision.
-- 🚀 Continuously building practical AI and Data Science projects.
+</td>
+</tr>
+</table>
 
-**Currently seeking a 6-month end-of-studies internship (PFE), starting February 2027.**
+<br/>
 
----
-
-## ⚙️ Technical Skills
-
-### Programming Languages
-
-<div align="center">
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black)
-
-</div>
-
-### Machine Learning & Deep Learning
+<!-- ═════════════════════════ TECH STACK ═════════════════════════ -->
+## ⚙️ Tech Stack
 
 <div align="center">
 
-![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
-![Keras](https://img.shields.io/badge/Keras-D00000?style=for-the-badge&logo=keras&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+<table>
+<tr>
+<td align="center" width="25%"><b>Languages</b></td>
+<td align="center" width="75%">
+<img src="https://skillicons.dev/icons?i=py,java,c,mysql&theme=dark" alt="languages"/>
+</td>
+</tr>
+<tr>
+<td align="center"><b>ML & Deep Learning</b></td>
+<td align="center">
+<img src="https://skillicons.dev/icons?i=tensorflow,pytorch,sklearn,numpy,pandas&theme=dark" alt="ml"/>
+<br/>
+<img src="https://img.shields.io/badge/Keras-D00000?style=flat-square&logo=keras&logoColor=white" alt="Keras"/>
+</td>
+</tr>
+<tr>
+<td align="center"><b>Data & Big Data</b></td>
+<td align="center">
+<img src="https://skillicons.dev/icons?i=spark,hadoop,mysql,postgres&theme=dark" alt="data"/>
+</td>
+</tr>
+<tr>
+<td align="center"><b>Backend & Web</b></td>
+<td align="center">
+<img src="https://skillicons.dev/icons?i=fastapi,flask,nodejs,express,react&theme=dark" alt="web"/>
+</td>
+</tr>
+<tr>
+<td align="center"><b>Tools & Viz</b></td>
+<td align="center">
+<img src="https://skillicons.dev/icons?i=git,docker,powerbi&theme=dark" alt="tools"/>
+<br/>
+<img src="https://img.shields.io/badge/Matplotlib-11557C?style=flat-square&logo=python&logoColor=white" alt="Matplotlib"/>
+</td>
+</tr>
+</table>
 
 </div>
 
-### Data Engineering & Big Data
+<br/>
 
-<div align="center">
-
-![Apache Spark](https://img.shields.io/badge/Apache_Spark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white)
-![Hadoop](https://img.shields.io/badge/Hadoop-66CCFF?style=for-the-badge&logo=apachehadoop&logoColor=black)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-
-</div>
-
-### Visualization & Development
-
-<div align="center">
-
-![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=python&logoColor=white)
-![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-
-</div>
-
----
-
+<!-- ═════════════════════════ PROJECTS ═════════════════════════ -->
 ## 🚀 Featured Projects
 
-### 01. OCP GMAO — Industrial AI & Predictive Maintenance
+<div align="center">
 
-**Industrial Maintenance Management System with Machine Learning Integration**
+| 🏭 **OCP GMAO** | 🫀 **CardioScan** | 🩺 **Oncology RAG** |
+|:---:|:---:|:---:|
+| Predictive maintenance | ECG classification | Medical knowledge assistant |
+| ![recall](https://img.shields.io/badge/Recall-78.4%25-2EA043?style=for-the-badge) | ![auc](https://img.shields.io/badge/ROC--AUC-0.871-1F6FEB?style=for-the-badge) | ![rag](https://img.shields.io/badge/RAG-No%20external%20LLM%20API-8B5CF6?style=for-the-badge) |
 
-Developed an industrial maintenance management solution designed to support equipment lifecycle management, maintenance operations and predictive maintenance.
+| 🛒 **Amazon Reviews** | 🏙️ **Smart Urban Care** |
+|:---:|:---:|
+| Distributed sentiment analysis | AI for smart cities |
+| ![f1](https://img.shields.io/badge/Macro%20F1-0.757-EC4899?style=for-the-badge) | [![demo](https://img.shields.io/badge/Live%20Demo-Vercel-000000?style=for-the-badge&logo=vercel)](https://smart-urban-care.vercel.app/) |
 
-**Key Features**
-- Preventive and corrective maintenance management.
-- Equipment tracking using QR codes and RFID.
-- Machine Learning models for predictive maintenance.
-- Equipment performance analysis and maintenance indicators.
+</div>
 
-**Machine Learning**
-- Random Forest Regressor.
-- Gradient Boosting Classifier.
-- Model evaluation on 1,814 motor test records.
-- Classification recall: **78.4%**.
+<br/>
 
-**Tech Stack:** Python · Scikit-learn · React · Node.js · Express · MySQL
+<details open>
+<summary><b>🏭 01 · OCP GMAO — Industrial AI & Predictive Maintenance</b></summary>
+<br/>
 
----
+Industrial maintenance management system with Machine Learning integration, supporting equipment lifecycle management and predictive maintenance.
 
-### 02. CardioScan — ECG Classification
+| | |
+|---|---|
+| **Features** | Preventive & corrective maintenance · QR code / RFID equipment tracking · performance analysis & maintenance indicators |
+| **ML** | Random Forest Regressor · Gradient Boosting Classifier · evaluated on 1,814 motor test records |
+| **Result** | Classification recall **78.4 %** |
+| **Stack** | `Python` `Scikit-learn` `React` `Node.js` `Express` `MySQL` |
 
-**Deep Learning & Machine Learning for ECG Signal Analysis**
+</details>
 
-An intelligent ECG classification project focused on analyzing electrocardiogram signals and identifying cardiac patterns.
+<details>
+<summary><b>🫀 02 · CardioScan — ECG Classification</b></summary>
+<br/>
 
-**Key Highlights**
-- PTB-XL dataset containing 21,799 ECG records.
-- Signal preprocessing and feature analysis.
-- Deep Learning and classification experiments.
-- Model evaluation using ROC-AUC and F1-score.
+Deep Learning and Machine Learning for ECG signal analysis and cardiac pattern identification.
 
-**Results**
-- ROC-AUC: **0.871**
-- F1-score: **0.73**
+| | |
+|---|---|
+| **Data** | PTB-XL · 21,799 ECG records |
+| **Work** | Signal preprocessing · feature analysis · Deep Learning & classification experiments |
+| **Results** | ROC-AUC **0.871** · F1-score **0.73** |
+| **Stack** | `Python` `Deep Learning` `Scikit-learn` `FastAPI` |
 
-**Tech Stack:** Python · Deep Learning · Scikit-learn · FastAPI
+</details>
 
----
+<details>
+<summary><b>🩺 03 · Oncology RAG — Medical Knowledge Assistant</b></summary>
+<br/>
 
-### 03. Oncology RAG — Medical Knowledge Assistant
+Retrieval-Augmented Generation assistant for oncology knowledge, built on Moroccan medical references.
 
-**Retrieval-Augmented Generation for Oncology Knowledge**
+| | |
+|---|---|
+| **Highlights** | Retrieval from specialized documentation · document processing & structuring · context-aware Q&A · traceable references |
+| **Design** | No external LLM API dependency |
+| **Stack** | `Python` `NLP` `RAG` `Information Retrieval` |
 
-An intelligent assistant designed to retrieve and organize oncology-related information using a Retrieval-Augmented Generation architecture and Moroccan medical references.
+</details>
 
-**Key Highlights**
-- Knowledge retrieval from specialized documentation.
-- Document processing and information structuring.
-- Context-aware question answering.
-- Focus on traceable medical references.
-- No external LLM API dependency.
+<details>
+<summary><b>🛒 04 · Amazon Reviews — Big Data & Sentiment Analysis</b></summary>
+<br/>
 
-**Tech Stack:** Python · NLP · RAG · Information Retrieval
+Scalable, distributed sentiment analysis pipeline built on Apache Spark.
 
----
+| | |
+|---|---|
+| **Scale** | 500,000+ training reviews |
+| **Method** | TF-IDF with bigrams · Logistic Regression · Naive Bayes |
+| **Result** | Macro F1-score **0.757** |
+| **Stack** | `Python` `Apache Spark` `NLP` `TF-IDF` `Scikit-learn` |
 
-### 04. Amazon Reviews — Big Data & Sentiment Analysis
+</details>
 
-**Distributed Sentiment Analysis Pipeline**
+<details>
+<summary><b>🏙️ 05 · Smart Urban Care — AI for Smart Cities</b></summary>
+<br/>
 
-A scalable sentiment analysis project using Apache Spark to process large volumes of Amazon customer reviews.
+AI-powered urban management prototype improving interaction between citizens and urban services in Tangier.
 
-**Key Highlights**
-- Processing of 500,000+ training reviews.
-- TF-IDF with bigram feature extraction.
-- Logistic Regression and Naive Bayes.
-- Distributed data processing with Apache Spark.
+| | |
+|---|---|
+| **Highlights** | Smart urban services · citizen-oriented platform · interface in French, Arabic and Darija |
+| **Demo** | [smart-urban-care.vercel.app](https://smart-urban-care.vercel.app/) |
+| **Stack** | `Python` `AI` `React` |
 
-**Results**
-- Macro F1-score: **0.757**
-- Streaming-oriented processing pipeline.
+</details>
 
-**Tech Stack:** Python · Apache Spark · NLP · TF-IDF · Scikit-learn
+<br/>
 
----
+<!-- ═════════════════════════ WORKFLOW ═════════════════════════ -->
+## 🧭 How I Work
 
-### 05. Smart Urban Care — AI for Smart Cities
+```mermaid
+flowchart LR
+    A[📥 Data] --> B[🧹 Preprocessing<br/>no data leakage]
+    B --> C[🧪 Features &<br/>Representation]
+    C --> D[🤖 Modeling]
+    D --> E[📏 Evaluation<br/>right metrics]
+    E --> F[🚀 Deployment<br/>FastAPI · Docker]
+    E -.iterate.-> C
+```
 
-**AI-Powered Smart Urban Management Platform**
+<br/>
 
-A prototype designed to support urban management and improve interactions between citizens and urban services in Tangier.
-
-**Key Highlights**
-- Smart urban services.
-- Citizen-oriented digital platform.
-- Multilingual interface: French, Arabic and Darija.
-- AI-oriented features and interactive demonstrations.
-
-**Tech Stack:** Python · AI · React · Web Technologies
-
-🌐 **Live Demo:** [smart-urban-care.vercel.app](https://smart-urban-care.vercel.app/)
-
----
-
+<!-- ═════════════════════════ ANALYTICS ═════════════════════════ -->
 ## 📊 GitHub Analytics
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Ayoubbourti&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub Statistics"/>
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=Ayoubbourti&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&bg_color=0D1117" alt="GitHub Stats"/>
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ayoubbourti&layout=compact&theme=tokyonight&hide_border=true&langs_count=8&bg_color=0D1117" alt="Top Languages"/>
 
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ayoubbourti&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top Languages"/>
+<img src="https://streak-stats.demolab.com?user=Ayoubbourti&theme=tokyonight&hide_border=true&background=0D1117" alt="GitHub Streak"/>
 
 <br/>
 
-<img src="https://streak-stats.demolab.com?user=Ayoubbourti&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Ayoubbourti&theme=tokyo-night&hide_border=true&area=true&bg_color=0D1117" width="100%" alt="Activity Graph"/>
 
 </div>
 
----
+<br/>
 
 ## 🐍 Contribution Activity
 
 <div align="center">
-
-<img src="https://raw.githubusercontent.com/Ayoubbourti/Ayoubbourti/output/github-contribution-grid-snake-dark.svg" alt="GitHub Contribution Snake Animation" width="100%"/>
-
+<img src="https://raw.githubusercontent.com/Ayoubbourti/Ayoubbourti/output/github-contribution-grid-snake-dark.svg" alt="Contribution snake" width="100%"/>
 </div>
 
----
+<br/>
 
-## 🎯 Current Focus
-
-- Strengthening Machine Learning and Deep Learning fundamentals.
-- Experimenting with Autoencoders and neural network architectures.
-- Exploring Generative AI, RAG and intelligent agents.
-- Improving model evaluation and optimization techniques.
-- Building end-to-end AI applications.
-
----
-
+<!-- ═════════════════════════ CONTACT ═════════════════════════ -->
 ## 🤝 Let's Connect
 
 <div align="center">
 
-I'm always interested in discussing Machine Learning, AI research, Data Science projects and innovative ideas.
+Always happy to talk Machine Learning, AI research, Data Science projects and new ideas.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Ayoub_Bourti-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/ayoub-bourti-b831b22b4/)
-
 [![Portfolio](https://img.shields.io/badge/Portfolio-ayoubbourti.github.io-8B5CF6?style=for-the-badge&logo=googlechrome)](https://ayoubbourti.github.io)
-
 [![GitHub](https://img.shields.io/badge/GitHub-Ayoubbourti-181717?style=for-the-badge&logo=github)](https://github.com/Ayoubbourti)
 
 <br/>
 
 **Building intelligent systems. Learning continuously. Creating impact through AI.**
 
-⭐ *Thanks for visiting my profile!*
+<img src="https://capsule-render.vercel.app/api?type=waving&height=140&color=0:EC4899,35:8B5CF6,70:1F6FEB,100:0D1117&section=footer" width="100%" alt="footer"/>
 
 </div>
