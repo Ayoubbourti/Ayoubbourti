@@ -122,14 +122,22 @@ I enjoy working across the machine learning lifecycle, from data preparation and
 
 <!-- ===================== GITHUB ANALYTICS ===================== -->
 
+
 ## GitHub Analytics
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Ayoubbourti&show_icons=true&hide_border=true&theme=transparent&rank_icon=github" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ayoubbourti&layout=compact&hide_border=true&theme=transparent" />
+  <img
+    src="https://github-readme-stats.vercel.app/api?username=Ayoubbourti&show_icons=true&theme=github_dark&hide_border=true&cache_seconds=86400"
+    height="170"
+    alt="GitHub Stats"
+  />
+  <img
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ayoubbourti&layout=compact&theme=github_dark&hide_border=true&cache_seconds=86400"
+    height="170"
+    alt="Top Languages"
+  />
 </p>
 
----
 
 <!-- ===================== CONNECT ===================== -->
 
